@@ -6,3 +6,16 @@ Pour les jeux dont je me suis inspiré :
 * **Super metroid** : Pour les phases d'exploration, acquisition des power-ups
 * **FF9** : Pour le systeme d'acquisition des skills passif (sur equipment)
 * **ragnarok online** : Pour le systeme de level up, l'UI
+
+## Histoire
+wip...
+## Skills
+wip...
+## Map
+wip...
+## Enemies
+wip...
+## Equipment
+wip...
+## Feedback
+## Credits
