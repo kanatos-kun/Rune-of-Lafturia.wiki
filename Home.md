@@ -8,9 +8,8 @@ Pour les jeux dont je me suis inspiré :
 * **ragnarok online** : Pour le systeme de level up, l'UI
 
 [Histoire](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Histoire)
-Skills
-Map
-Enemies
-Equipment
-Feedback
-Credits
+[Skills](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Skills)
+[Map](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Map)
+[Enemies](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Enemies)
+[Equipment](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Equipment)
+[Credits](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Credits)
