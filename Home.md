@@ -7,9 +7,9 @@ Pour les jeux dont je me suis inspiré :
 * **FF9** : Pour le systeme d'acquisition des skills passif (sur equipment)
 * **ragnarok online** : Pour le systeme de level up, l'UI
 
-[Histoire](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Histoire)
-[Skills](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Skills)
-[Map](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Map)
-[Enemies](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Enemies)
-[Equipment](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Equipment)
+* [Histoire](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Histoire)
+* [Skills](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Skills)
+* [Map](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Map)
+* [Enemies](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Enemies)
+* [Equipment](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Equipment)
 [Credits](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Credits)
