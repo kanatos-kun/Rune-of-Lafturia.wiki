@@ -7,7 +7,7 @@ Pour les jeux dont je me suis inspiré :
 * **FF9** : Pour le systeme d'acquisition des skills passif (sur equipment)
 * **ragnarok online** : Pour le systeme de level up, l'UI
 
-## Histoire
+## [Histoire](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Histoire)
 wip...
 ## Skills
 wip...
