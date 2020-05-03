@@ -11,5 +11,6 @@ Pour les jeux dont je me suis inspiré :
 * [Skills](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Skills)
 * [Map](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Map)
 * [Enemies](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Enemies)
+* [Gameplay](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Gameplay)
 * [Equipment](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Equipment)
 * [Credits](https://github.com/kanatos-kun/Rune-of-Lafturia/wiki/Credits)
